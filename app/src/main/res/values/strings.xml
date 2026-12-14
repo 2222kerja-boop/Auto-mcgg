@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MCGG Assistant</string>
+    <string name="accessibility_service_label">MCGG Assistant gesture control</string>
+</resources>
